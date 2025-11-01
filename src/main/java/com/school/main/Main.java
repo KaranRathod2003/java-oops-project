@@ -14,6 +14,7 @@ public class Main {
         System.out.println(student1.toString() + "\n" + student2.toString());
         Book book1 = new Book();
         book1.bookName = "Atomic Habit";
+        book1.AuthorName = "James Clear";
 
         System.out.println(book1.toString());
 
